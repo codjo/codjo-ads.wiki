@@ -26,7 +26,7 @@ La librairie utilise le "ADS Test-Environment", cette instance est administrable
 Les projets/utilisateurs de test sont les suivants :
 <table>
 <tr>
-<th>**Project FrFwk1**</th><th>**Project FrFwk2**</th><th>**Project FrFwk3**</th></tr>
+<th>Project FrFwk1</th><th>Project FrFwk2</th><th>Project FrFwk3</th></tr>
 <tr>
 <td> FrFwk1Appl </td>
 <td> FrFwk2Appl </td>
@@ -56,7 +56,7 @@ Les projets/utilisateurs de test sont les suivants :
 
 <table>
 <tr>
-<th></th><th>**FrFwk1 Administrator**</th><th>**FrFwk1 ProjectManager**</th><th>**FrFwk1 UploadUser**</th><th>**FrFwk1 PublishUser**</th><th>**FrFwk2 UploadUser**</th><th>**FrFwk2 PublishUser**</th><th>**FrFwk3 UploadUser**</th><th>**FrFwk3 PublishUser**</th></tr>
+<th></th><th>FrFwk1 Administrator</th><th>FrFwk1 ProjectManager</th><th>FrFwk1 UploadUser</th><th>FrFwk1 PublishUser</th><th>FrFwk2 UploadUser</th><th>FrFwk2 PublishUser</th><th>FrFwk3 UploadUser</th><th>FrFwk3 PublishUser</th></tr>
 <tr>
 <td> frsubmit1 </td>
 </tr>
